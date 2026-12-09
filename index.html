@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic · Clínica de Massagem</title>
+  <meta name="claude:search" content="Landing page da clínica de massagem Organic, em português. Mostra os serviços (massagem clássica, relaxante, terapêutica, modeladora, pedras quentes e drenagem linfática) sem preços, uma seção sobre a clínica, diferenciais, depoimentos e um botão de agendamento pelo WhatsApp. Visual de spa em tons escuros de marrom e verde-oliva com detalhes creme e dourado.">
+  <meta name="description" content="Organic — clínica de massagem. Massagem clássica, relaxante, terapêutica, modeladora, pedras quentes e drenagem linfática. Cuidado natural para corpo e mente.">
+  <meta name="theme-color" content="#2d3a16">
+  <meta property="og:title" content="Organic · Clínica de Massagem">
+  <meta property="og:description" content="Cuidado natural para corpo e mente.">
+  <meta property="og:image" content="assets/img/og-organic.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="brand" aria-label="Organic — início">
+        <img src="assets/img/logo-organic-cream.png" alt="Organic" class="brand__logo">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="btn btn--gold nav__cta-mobile">Agendar sessão</a>
+      </nav>
+
+      <a href="#contato" class="btn btn--gold btn--sm header__cta">Agendar</a>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/img/hero-massagem.jpg" alt="">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <img src="assets/img/leaf-cream.png" alt="" class="hero__leaf" aria-hidden="true">
+
+      <div class="container hero__content">
+        <p class="eyebrow reveal">Clínica de massagem</p>
+        <h1 class="hero__title reveal">Massagem profissional</h1>
+        <p class="hero__subtitle reveal">para saúde, beleza e<br>harmonia interior</p>
+
+        <ul class="hero__list reveal">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3-6-6-6-9.5C6 8 8.5 5 12 3c3.5 2 6 5 6 8.5 0 3.5-2 6.5-6 9.5Z"/><path d="M12 21V9"/></svg>
+            Alívio de tensões e estresse
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+            Mais bem-estar no dia a dia
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Z"/><path d="M5 19 13 11"/></svg>
+            Cuidado natural com o seu corpo
+          </li>
+        </ul>
+
+        <a href="#contato" class="btn btn--gold reveal">
+          Agendar sessão
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <a href="#servicos" class="scroll-hint" aria-label="Rolar para serviços">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 9 5 5 5-5"/><path d="m7 5 5 5 5-5" opacity=".5"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="services" id="servicos">
+      <div class="container services__inner">
+        <div class="services__intro reveal">
+          <img src="assets/img/leaf-green.png" alt="" class="section-leaf" aria-hidden="true">
+          <h2 class="section-title">Nossos serviços</h2>
+          <p class="section-lead">Atendimento individual, pensado para cada cliente e para cada momento.</p>
+          <a href="#contato" class="btn btn--outline-dark">
+            Quero agendar
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="services__grid">
+          <article class="card reveal">
+            <img src="assets/img/servico-classica.jpg" alt="Massagem clássica nas costas" loading="lazy">
+            <div class="card__body">
+              <h3>Massagem clássica</h3>
+              <p>Movimentos firmes e ritmados que soltam a musculatura e ativam a circulação.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/img/servico-relaxante.jpg" alt="Cliente relaxando durante a massagem" loading="lazy">
+            <div class="card__body">
+              <h3>Massagem relaxante</h3>
+              <p>Toques suaves e lentos, óleos aromáticos e uma pausa completa para a mente.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/img/servico-terapeutica.jpg" alt="Massagem terapêutica na lombar" loading="lazy">
+            <div class="card__body">
+              <h3>Massagem terapêutica</h3>
+              <p>Foco em pontos de dor e contraturas, para devolver leveza e mobilidade.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/img/servico-modeladora.jpg" alt="Massagem modeladora" loading="lazy">
+            <div class="card__body">
+              <h3>Massagem modeladora</h3>
+              <p>Manobras intensas que ajudam a contornar o corpo e melhorar o aspecto da pele.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/img/ambiente-pedras.jpg" alt="Pedras quentes e vela" loading="lazy">
+            <div class="card__body">
+              <h3>Pedras quentes</h3>
+              <p>O calor das pedras vulcânicas aprofunda o relaxamento e aquece a musculatura.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/img/ambiente-toalhas.jpg" alt="Toalhas, pedras e vela no ambiente da clínica" loading="lazy">
+            <div class="card__body">
+              <h3>Drenagem linfática</h3>
+              <p>Movimentos delicados que reduzem o inchaço e trazem sensação de leveza.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="about" id="sobre">
+      <div class="container about__inner">
+        <div class="about__brand reveal">
+          <img src="assets/img/logo-organic-cream.png" alt="Organic" class="about__logo">
+          <p class="about__tagline">corpo · mente · natureza</p>
+        </div>
+        <div class="about__text reveal">
+          <p class="eyebrow eyebrow--dark">Sobre a Organic</p>
+          <h2 class="section-title">Um refúgio natural no meio da rotina</h2>
+          <p>A Organic nasceu da ideia de que cuidar do corpo é também cuidar da mente. Unimos técnicas de massagem consagradas a um ambiente acolhedor, com aromas suaves, luz baixa e produtos de origem natural.</p>
+          <p>Cada sessão começa com uma conversa: entendemos o que você sente e o que procura, e montamos um atendimento sob medida — seja para aliviar dores, desacelerar ou simplesmente se presentear.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DIFERENCIAIS ============ -->
+    <section class="why" id="diferenciais">
+      <div class="why__media" aria-hidden="true">
+        <img src="assets/img/ambiente-toalhas.jpg" alt="" loading="lazy">
+      </div>
+      <div class="container why__inner">
+        <h2 class="section-title section-title--light reveal">Por que escolher a Organic?</h2>
+        <ul class="why__list">
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Profissionais<br>experientes</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c-3-2.5-4.5-5-4.5-8S9 6.5 12 4c3 2.5 4.5 5 4.5 8s-1.5 5.5-4.5 8Z"/><path d="M12 20c-4 0-8-2-9-7 2.5-.5 4.5 0 5.5 1M12 20c4 0 8-2 9-7-2.5-.5-4.5 0-5.5 1"/></svg>
+            <span>Atendimento<br>individual</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Z"/><path d="M5 19 13 11"/></svg>
+            <span>Produtos<br>naturais</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3-1 4 0 7 .6 1.8 3 1.5 3-1 2 2 3 4 3 6a6 6 0 0 1-12 0c0-4 4-6 6-12Z"/></svg>
+            <span>Ambiente<br>acolhedor</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>Horários<br>flexíveis</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ DEPOIMENTOS ============ -->
+    <section class="reviews" id="depoimentos">
+      <div class="container reviews__inner">
+        <div class="reviews__intro reveal">
+          <h2 class="section-title section-title--light">O que dizem nossos clientes</h2>
+          <p class="section-lead section-lead--light">Experiências de quem já passou pela Organic.</p>
+        </div>
+
+        <div class="slider reveal" id="slider">
+          <button class="slider__arrow slider__arrow--prev" aria-label="Depoimento anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+          </button>
+
+          <div class="slider__viewport">
+            <div class="slider__track">
+              <figure class="review">
+                <div class="review__avatar" aria-hidden="true">A</div>
+                <blockquote>“Saí da sessão leve como não me sentia há meses. O cansaço foi embora e voltei a dormir bem. Obrigada!”</blockquote>
+                <figcaption>Ana, 34 anos <span class="stars" aria-label="5 estrelas">★★★★★</span></figcaption>
+              </figure>
+              <figure class="review">
+                <div class="review__avatar" aria-hidden="true">M</div>
+                <blockquote>“A massagem terapêutica resolveu uma dor nas costas que me acompanhava há tempos. Atendimento impecável.”</blockquote>
+                <figcaption>Marcos, 41 anos <span class="stars" aria-label="5 estrelas">★★★★★</span></figcaption>
+              </figure>
+              <figure class="review">
+                <div class="review__avatar" aria-hidden="true">J</div>
+                <blockquote>“O ambiente é lindo, cheiroso e tranquilo. Virou meu momento favorito do mês.”</blockquote>
+                <figcaption>Juliana, 29 anos <span class="stars" aria-label="5 estrelas">★★★★★</span></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <button class="slider__arrow slider__arrow--next" aria-label="Próximo depoimento">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+
+          <div class="slider__dots" role="tablist" aria-label="Escolher depoimento"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA / CONTATO ============ -->
+    <section class="cta" id="contato">
+      <div class="cta__media" aria-hidden="true">
+        <img src="assets/img/ambiente-pedras.jpg" alt="" loading="lazy">
+      </div>
+      <div class="container cta__inner">
+        <div class="cta__text reveal">
+          <h2 class="cta__title">Presenteie-se com um momento de cuidado</h2>
+          <p>Agende sua massagem hoje mesmo — respondemos rapidinho pelo WhatsApp.</p>
+        </div>
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20massagem%20na%20Organic." class="btn btn--gold btn--lg reveal" target="_blank" rel="noopener">
+          Agendar pelo WhatsApp
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#topo" class="brand" aria-label="Organic — voltar ao topo">
+        <img src="assets/img/logo-organic-cream.png" alt="Organic" class="brand__logo">
+      </a>
+
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="social">
+        <a href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-3.6A8 8 0 1 1 8 19.1L4 20Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.3-1.8-.9-.8.8c-1-.4-2-1.4-2.3-2.3l.8-.8-.9-1.8L9 9.5Z"/></svg>
+        </a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg>
+        </a>
+        <a href="https://maps.google.com/" target="_blank" rel="noopener" aria-label="Localização">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="footer__copy container">© <span id="ano">2026</span> Organic · Clínica de Massagem. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
