@@ -61,22 +61,16 @@
     var index = 0, timer;
 
     for (var i = 0; i < slides.length; i++) {
-      var b = document.createElement('button');
-      b.setAttribute('role', 'tab');
-      b.setAttribute('aria-label', 'Depoimento ' + (i + 1));
-      b.addEventListener('click', (function (n) { return function () { go(n); restart(); }; })(i));
-      dots.appendChild(b);
+      dots.appendChild(document.createElement('span'));
     }
 
     function go(n) {
       index = (n + slides.length) % slides.length;
       track.style.transform = 'translateX(' + (-index * 100) + '%)';
-      Array.prototype.forEach.call(dots.children, function (d, j) { d.setAttribute('aria-selected', String(j === index)); });
+      Array.prototype.forEach.call(dots.children, function (d, j) { d.classList.toggle('is-on', j === index); });
     }
     function restart() { clearInterval(timer); timer = setInterval(function () { go(index + 1); }, 6000); }
 
-    slider.querySelector('.slider__arrow--prev').addEventListener('click', function () { go(index - 1); restart(); });
-    slider.querySelector('.slider__arrow--next').addEventListener('click', function () { go(index + 1); restart(); });
 
     var startX = null;
     track.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });

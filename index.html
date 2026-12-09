@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Organic · Clínica de Massagem</title>
-  <meta name="claude:search" content="Landing page da clínica de massagem Organic, em português. Mostra os serviços (massagem clássica, relaxante, terapêutica, modeladora, pedras quentes e drenagem linfática) sem preços, uma seção sobre a clínica, diferenciais, depoimentos e um botão de agendamento pelo WhatsApp. Visual de spa em tons escuros de marrom e verde-oliva com detalhes creme e dourado.">
+  <meta name="claude:search" content="Landing page da clínica de massagem Organic, em português. Mostra os serviços (massagem clássica, relaxante, terapêutica, modeladora, pedras quentes e drenagem linfática) sem preços, uma seção sobre a clínica, diferenciais, depoimentos que passam sozinhos e um fechamento convidativo, sem botões de agendamento. Visual de spa em tons escuros de marrom e verde-oliva com detalhes creme e dourado.">
   <meta name="description" content="Organic — clínica de massagem. Massagem clássica, relaxante, terapêutica, modeladora, pedras quentes e drenagem linfática. Cuidado natural para corpo e mente.">
   <meta name="theme-color" content="#2d3a16">
   <meta property="og:title" content="Organic · Clínica de Massagem">
@@ -32,10 +32,7 @@
         <a href="#diferenciais">Diferenciais</a>
         <a href="#depoimentos">Depoimentos</a>
         <a href="#contato">Contato</a>
-        <a href="#contato" class="btn btn--gold nav__cta-mobile">Agendar sessão</a>
       </nav>
-
-      <a href="#contato" class="btn btn--gold btn--sm header__cta">Agendar</a>
 
       <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
         <span></span><span></span><span></span>
@@ -72,15 +69,7 @@
           </li>
         </ul>
 
-        <a href="#contato" class="btn btn--gold reveal">
-          Agendar sessão
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
       </div>
-
-      <a href="#servicos" class="scroll-hint" aria-label="Rolar para serviços">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 9 5 5 5-5"/><path d="m7 5 5 5 5-5" opacity=".5"/></svg>
-      </a>
     </section>
 
     <!-- ============ SERVIÇOS ============ -->
@@ -90,22 +79,18 @@
           <img src="assets/img/leaf-green.png" alt="" class="section-leaf" aria-hidden="true">
           <h2 class="section-title">Nossos serviços</h2>
           <p class="section-lead">Atendimento individual, pensado para cada cliente e para cada momento.</p>
-          <a href="#contato" class="btn btn--outline-dark">
-            Quero agendar
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
         </div>
 
         <div class="services__grid">
           <article class="card reveal">
-            <img src="assets/img/servico-classica.jpg" alt="Massagem clássica nas costas" loading="lazy">
+            <img src="assets/img/servico-classica.jpg" alt="Massagem clássica nas costas, à luz de velas" loading="lazy">
             <div class="card__body">
               <h3>Massagem clássica</h3>
               <p>Movimentos firmes e ritmados que soltam a musculatura e ativam a circulação.</p>
             </div>
           </article>
           <article class="card reveal">
-            <img src="assets/img/servico-relaxante.jpg" alt="Cliente relaxando durante a massagem" loading="lazy">
+            <img src="assets/img/servico-relaxante.jpg" alt="Óleo aromático sendo aquecido nas mãos" loading="lazy">
             <div class="card__body">
               <h3>Massagem relaxante</h3>
               <p>Toques suaves e lentos, óleos aromáticos e uma pausa completa para a mente.</p>
@@ -133,7 +118,7 @@
             </div>
           </article>
           <article class="card reveal">
-            <img src="assets/img/ambiente-toalhas.jpg" alt="Toalhas, pedras e vela no ambiente da clínica" loading="lazy">
+            <img src="assets/img/servico-drenagem.jpg" alt="Toque suave no rosto durante a massagem" loading="lazy">
             <div class="card__body">
               <h3>Drenagem linfática</h3>
               <p>Movimentos delicados que reduzem o inchaço e trazem sensação de leveza.</p>
@@ -162,7 +147,7 @@
     <!-- ============ DIFERENCIAIS ============ -->
     <section class="why" id="diferenciais">
       <div class="why__media" aria-hidden="true">
-        <img src="assets/img/ambiente-toalhas.jpg" alt="" loading="lazy">
+        <img src="assets/img/ambiente-sala.jpg" alt="" loading="lazy">
       </div>
       <div class="container why__inner">
         <h2 class="section-title section-title--light reveal">Por que escolher a Organic?</h2>
@@ -200,9 +185,6 @@
         </div>
 
         <div class="slider reveal" id="slider">
-          <button class="slider__arrow slider__arrow--prev" aria-label="Depoimento anterior">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
-          </button>
 
           <div class="slider__viewport">
             <div class="slider__track">
@@ -224,11 +206,7 @@
             </div>
           </div>
 
-          <button class="slider__arrow slider__arrow--next" aria-label="Próximo depoimento">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-          </button>
-
-          <div class="slider__dots" role="tablist" aria-label="Escolher depoimento"></div>
+          <div class="slider__dots" aria-hidden="true"></div>
         </div>
       </div>
     </section>
@@ -236,17 +214,13 @@
     <!-- ============ CTA / CONTATO ============ -->
     <section class="cta" id="contato">
       <div class="cta__media" aria-hidden="true">
-        <img src="assets/img/ambiente-pedras.jpg" alt="" loading="lazy">
+        <img src="assets/img/ambiente-oleo.jpg" alt="" loading="lazy">
       </div>
       <div class="container cta__inner">
         <div class="cta__text reveal">
           <h2 class="cta__title">Presenteie-se com um momento de cuidado</h2>
-          <p>Agende sua massagem hoje mesmo — respondemos rapidinho pelo WhatsApp.</p>
+          <p>Na Organic, cada sessão é um convite para desacelerar e se reconectar.</p>
         </div>
-        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20massagem%20na%20Organic." class="btn btn--gold btn--lg reveal" target="_blank" rel="noopener">
-          Agendar pelo WhatsApp
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
       </div>
     </section>
   </main>
@@ -265,18 +239,6 @@
         <a href="#depoimentos">Depoimentos</a>
         <a href="#contato">Contato</a>
       </nav>
-
-      <div class="social">
-        <a href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-3.6A8 8 0 1 1 8 19.1L4 20Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.3-1.8-.9-.8.8c-1-.4-2-1.4-2.3-2.3l.8-.8-.9-1.8L9 9.5Z"/></svg>
-        </a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg>
-        </a>
-        <a href="https://maps.google.com/" target="_blank" rel="noopener" aria-label="Localização">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>
-        </a>
-      </div>
     </div>
     <p class="footer__copy container">© <span id="ano">2026</span> Organic · Clínica de Massagem. Todos os direitos reservados.</p>
   </footer>
